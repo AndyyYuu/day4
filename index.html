@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>Google Advent of Agents · Day 4</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      margin: 40px;
+      line-height: 1.7;
+      color: #111827;
+      background: #ffffff;
+    }
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      margin-top: 2.5rem;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 0.3rem;
+    }
+    p {
+      margin: 0.8rem 0;
+      max-width: 860px;
+    }
+    ul {
+      margin-left: 1.5rem;
+      margin-top: 0.5rem;
+      max-width: 860px;
+    }
+    li {
+      margin-bottom: 0.6rem;
+    }
+    .tagline {
+      font-size: 1.1rem;
+      color: #374151;
+      margin-bottom: 1.8rem;
+    }
+    .highlight {
+      background: #f9fafb;
+      border-left: 4px solid #6366f1;
+      padding: 1rem;
+      margin: 1.6rem 0;
+      max-width: 860px;
+    }
+    pre {
+      background: #0f172a;
+      color: #e5e7eb;
+      padding: 1rem;
+      overflow-x: auto;
+      border-radius: 6px;
+      margin-top: 1rem;
+      max-width: 860px;
+    }
+    code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    }
+    .section {
+      margin-bottom: 3.5rem;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Day 4 · Google’s Advent of Agents</h1>
+<p class="tagline">
+  Agent Engine 现已支持「基于源码的部署（Source-based Deployment）」
+</p>
+
+<div class="section">
+  <p>
+    <strong>Agent Engine</strong> 现在支持直接从<strong>源代码</strong>部署到生产环境。  
+    你的源码即生产版本，彻底消除开发到部署之间的摩擦。
+  </p>
+
+  <p>
+    本地能跑的 Agent，  
+    现在<strong>原样</strong>跑在生产环境。
+  </p>
+</div>
+
+<div class="section">
+  <h2>你不再需要处理这些问题</h2>
+
+  <ul>
+    <li><strong>Pickle 错误</strong></li>
+    <li><strong>序列化地狱（Serialization nightmares）</strong></li>
+    <li><strong>模块路径混乱（Module path headaches）</strong></li>
+  </ul>
+
+  <div class="highlight">
+    运行环境一致。  
+    行为一致。  
+    开发与部署之间的鸿沟，正式消失。
+  </div>
+</div>
+
+<div class="section">
+  <h2>使用 Agent Starter Pack 快速上手</h2>
+
+  <p>
+    Agent Engine 的源码部署能力已经完整集成进 <strong>Agent Starter Pack</strong>。
+  </p>
+
+  <h3>新建一个项目</h3>
+
+  <pre><code>uvx agent-starter-pack create my-agent -a adk_base -d agent_engine</code></pre>
+
+  <p>
+    该命令会创建一个基于 ADK 的 Agent 项目，  
+    并直接配置为使用 Agent Engine 进行部署。
+  </p>
+
+  <h3>已有 ADK Agent？直接升级</h3>
+
+  <pre><code>uvx agent-starter-pack enhance --d agent_engine</code></pre>
+
+  <p>
+    无需重构现有逻辑，  
+    只需增强（enhance）即可启用源码级部署。
+  </p>
+</div>
+
+<div class="section">
+  <h2>部署只需要一步</h2>
+
+  <pre><code>make deploy</code></pre>
+
+  <div class="highlight">
+    就这么多。  
+    没有打包黑盒。  
+    没有隐式转换。  
+    没有环境偏差。
+  </div>
+</div>
+
+<div class="section">
+  <h2>相关资源（Resources）</h2>
+
+  <ul>
+    <li><a href="https://www.bilibili.com/video/BV1nPvpBQEmR/?spm_id_from=333.1387.homepage.video_card.click" target="_blank">基于源码部署（Source-based Deployment）的视频演示</a></li>
+    <li><a href="https://github.com/GoogleCloudPlatform/agent-starter-pack" target="_blank">Agent Starter Pack 官方仓库</a></li>
+    
+  </ul>
+</div>
+
+</body>
+</html>
